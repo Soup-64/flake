@@ -116,6 +116,7 @@
   # SOFTWARE
 
   environment.systemPackages = with pkgs; [
+    jellyfin-desktop
     mindustry-wayland
     strawberry
     wineWow64Packages.staging
