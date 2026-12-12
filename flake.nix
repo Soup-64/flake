@@ -3,7 +3,7 @@
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
     lanzaboote = {
       # pull upstream fix blocking evaluation
-      url = "github:nix-community/lanzaboote/v1.1.0";
+      url = "github:nix-community/lanzaboote/v1.2.0";
       # Optional but recommended to limit the size of your system closure
       inputs = {
         nixpkgs.follows = "nixpkgs";
@@ -11,9 +11,9 @@
     };
 
     #Sienna builds stable
-    nixpkgs-stable.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs-stable.url = "github:NixOS/nixpkgs/nixos-26.11";
     lanzaboote-stable = {
-      url = "github:nix-community/lanzaboote/v1.0.0";
+      url = "github:nix-community/lanzaboote/v1.2.0";
       # Optional but recommended to limit the size of your system closure
       inputs = {
         nixpkgs.follows = "nixpkgs-stable";
