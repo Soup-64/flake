@@ -80,6 +80,10 @@
 
   # SYSTEM STUFF
 
+  fileSystems."/" = {
+    options = lib.mkDefault  [ "noatime" ];
+  };
+
   systemd.services.systemd-journal-flush.enable = true;
   services.journald.settings.Journal = {
     SystemMaxUse = "100M";
@@ -265,7 +269,7 @@
   #drive SMART reporting
   services.smartd = {
     enable = true;
-    autodetect = false;
+    autodetect = lib.mkDefault false;
   };
 
   #fixes some disgusting bugs with mounting the M drive
