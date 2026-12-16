@@ -37,15 +37,21 @@
           modules = [ ./Auburn ];
         };
 
+        Selenium = nixpkgs.lib.nixosSystem {
+          specialArgs = { inherit inputs; };
+          modules = [ ./Selenium ];
+        };
+
         Sienna = nixpkgs-stable.lib.nixosSystem {
           specialArgs = { inherit inputs; };
           modules = [ ./Sienna ];
         };
 
-        Selenium = nixpkgs.lib.nixosSystem {
+        Amaranth = nixpkgs-stable.lib.nixosSystem {
           specialArgs = { inherit inputs; };
-          modules = [ ./Selenium ];
+          modules = [ ./Amaranth ];
         };
+
 
       };
 
