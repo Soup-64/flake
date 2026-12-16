@@ -22,6 +22,10 @@
   # Potential funnies with RT card
   hardware.enableAllFirmware = true;
 
+  fileSystems."/" = {
+    options = [ "noatime" ];
+  };
+
   # Server auto stop start jobs
   services.cron = {
     enable = true;
@@ -31,8 +35,20 @@
     ];
   };
 
+   networking.networkmanager.settings = {
+    #connection = {
+    #  "ipv4.dhcp-client-id" = "mac";
+    #  "ipv4.dhcp-vendor-class-identifier" = "MSFT 5.0";
+    #};
+    connectivity = {
+      uri = "http://nmcheck.gnome.org/check_network_status.txt";
+      response = "NetworkManager is online";
+      interval = 300;
+    };
+  };
+
   boot.kernelParams = [
-    "video=HDMI-A-1:2560x1440@60"
+    #"video=HDMI-A-1:2560x1440@60"
     "pcie_aspm=off" # more attempts at stabilizing network
     "pcie_port_pm=off" # hotswap incompat
   ];

@@ -125,14 +125,10 @@
     enable = true;
     settings = {
       # Plain DNS upstream
-      upstream = [ "https://cloudflare-dns.com/dns-query" ];
-      bootstrap = [
-        "141.219.100.30"
-        "141.219.70.130"
-        "1.1.1.1" 
-        "1.0.0.1" 
+      upstream = [
+        "https://1.1.1.1/dns-query"
+        "https://1.0.0.1/dns-query"
       ];
-
       listen-addrs = [ "127.0.0.1" ];
       listen-ports = [ 53 ];
     };
