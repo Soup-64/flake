@@ -14,6 +14,13 @@
     "nix-command"
     "flakes"
   ];
+
+  nixpkgs.overlays = [
+    (final: prev: {
+      rust-docs = prev.runCommand "rust-docs-empty" {} "mkdir -p $out";
+    })
+  ];
+
   nix.gc = {
     automatic = true;
     dates = "daily";

@@ -177,7 +177,7 @@
       withVencord = true;
     })
     vesktop
-    jetbrains.pycharm
+    pycharm
     #jetbrains.clion
     darktable
     gof5
