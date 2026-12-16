@@ -20,6 +20,9 @@
 
   # HARDWARE
 
+  services.fprintd.enable = true;
+  security.pam.services.login.fprintAuth = false; #disable at login but allow elsewhere
+
   fileSystems."/" = {
     options = [ "noatime" ];
   };
