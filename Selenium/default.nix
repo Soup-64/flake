@@ -20,6 +20,12 @@
 
   # HARDWARE
 
+  hardware.enableAllFirmware = true;
+
+  boot.kernelParams = [
+    "pcie_aspm=off"
+  ];
+
   services.fprintd.enable = true;
   security.pam.services.login.fprintAuth = false; #disable at login but allow elsewhere
 

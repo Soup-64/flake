@@ -114,7 +114,7 @@
   # oops all AMD!
   boot.kernelParams = [
     "loglevel=3"
-    "amd_pstate=active"
+    "amd_pstate=guided"
   ];
 
   #fix vconsole race condition where loadkeys fails to find font since the FS isn't ready
