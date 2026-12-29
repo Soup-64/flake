@@ -20,7 +20,7 @@
 
   # HARDWARE
 
-  hardware.enableAllFirmware = true;
+  #hardware.enableAllFirmware = true;
 
   boot.kernelParams = [
     "pcie_aspm=off"

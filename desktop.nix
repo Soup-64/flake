@@ -247,7 +247,11 @@
 
   services.printing = {
     enable = true;
-    drivers = [ pkgs.epson-escpr ];
+    drivers = with pkgs; [
+      cups-filters
+      cups-browsed
+      pkgs.epson-escpr
+    ];
   };
   services.printing.cups-pdf.enable = true;
   #printer discovery

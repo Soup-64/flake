@@ -87,6 +87,9 @@
 
   # SYSTEM STUFF
 
+  hardware.enableRedistributableFirmware = true; #separate set as result of allfirmware breaking at times
+  hardware.enableAllFirmware = true;
+
   fileSystems."/" = {
     options = lib.mkDefault  [ "noatime" ];
   };
